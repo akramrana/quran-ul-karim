@@ -996,6 +996,10 @@ public class MainActivity extends AppCompatActivity {
             scaleX.start();
             scaleY.start();
         }
+
+        findViewById(R.id.dhikr_reflection).setOnClickListener(v -> {
+            startActivity(new Intent(this, DhikrReflectionActivity.class));
+        });
     }
 
     boolean isDbHealthy() {

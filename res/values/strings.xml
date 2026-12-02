@@ -387,14 +387,14 @@
 
     <!-- Data source information -->
     <string name="about_data_source"><![CDATA[
-Quran data was obtained from
-<a href="https://github.com/quran">github.com/quran</a>.
+        Quran data was obtained from
+        <a href="https://github.com/quran">github.com/quran</a>.
 
-Translations are sourced from
-<a href="https://github.com/fawazahmed0/quran-api">fawazahmed0/quran-api</a>.
+        Translations are sourced from
+        <a href="https://github.com/fawazahmed0/quran-api">fawazahmed0/quran-api</a>.
 
-If you notice any discrepancies in the Quran text or translations, please report them.
-]]></string>
+        If you notice any discrepancies in the Quran text or translations, please report them.
+        ]]></string>
 
     <!-- Recitation information -->
     <string name="about_recitation">Verse-by-verse recitations require an internet connection to download audio files.</string>
@@ -408,5 +408,7 @@ If you notice any discrepancies in the Quran text or translations, please report
     <string name="about_rate_app">Rate Us on Google Play</string>
     <string name="about_share_message">Assalamu Alaikum! I found this Quran Tafsir English Bangla app useful and thought you might benefit from it too.\n\n%s</string>
 
+    <string name="string_dhikr_reflection_en">Dhikr &amp; Reflection</string>
+    <string name="string_dhikr_reflection_bn">জিকির ও আত্মচিন্তন</string>
 
 </resources>
